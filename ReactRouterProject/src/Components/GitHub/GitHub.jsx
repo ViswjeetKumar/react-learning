@@ -9,7 +9,7 @@ export default function GitHub(){
     // const [data, setData] = useState([])
 
     // useEffect(()=>{
-    //     fetch('https://api.github.com/users/hiteshchoudhary')
+    //     fetch('https://api.github.com/users/ ViswjeetKumar')
     //     .then(res=>res.json())
     //     .then(data=>{setData(data)|| {}})
     // },[])
@@ -22,6 +22,6 @@ export default function GitHub(){
 }
 
 export const GitHubInfo = async()=>{
-    const responce = await fetch('https://api.github.com/users/hiteshchoudhary')
+    const responce = await fetch('https://api.github.com/users/ViswjeetKumar')
     return responce.json()
 }
